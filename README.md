@@ -66,9 +66,4 @@ python 01_python_basics/01_data_types.py
 - Python 3.9+
 - numpy, pandas, matplotlib, scikit-learn
 
----
 
-## 👤 Author
-
-MSc AI Student — Germany  
-Feel free to fork, star ⭐, and contribute!
