@@ -45,19 +45,7 @@ python-ml-basics/
 
 ---
 
-## 🚀 How to Use
 
-```bash
-# Clone the repo
-git clone https://github.com/YOUR_USERNAME/python-ml-basics.git
-cd python-ml-basics
-
-# Install dependencies
-pip install -r requirements.txt
-
-# Run any file
-python 01_python_basics/01_data_types.py
-```
 
 ---
 
